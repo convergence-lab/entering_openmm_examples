@@ -182,9 +182,9 @@
       </points>
       <points label="right_shoulder" source="manual" outside="0" occluded="1" points="3068.00,2418.00">
       </points>
-      <points label="left_hip" source="manual" outside="0" occluded="1" points="4903.00,2766.00">
+      <points label="left_hip" source="manual" outside="1" occluded="0" points="0.00,0.00">
       </points>
-      <points label="right_hip" source="manual" outside="0" occluded="1" points="4500.00,2647.00">
+      <points label="right_hip" source="manual" outside="1" occluded="0" points="0.00,0.00">
       </points>
     </skeleton>
   </image>

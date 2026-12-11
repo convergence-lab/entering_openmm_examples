@@ -91,8 +91,8 @@ def draw_panel(photo, source_size, box, points, accent):
         r = LABEL_RADIUS
         draw.ellipse((a - r, b - r, a + r, b + r), fill=DARK, outline=color, width=4)
         draw.text((a, b), str(number), fill='white', anchor='mm', font_size=43)
-    outside = [str(i) for i, name in enumerate(LANDMARKS, 1) if name not in visible]
-    return image, outside
+    omitted = [str(i) for i, name in enumerate(LANDMARKS, 1) if name not in visible]
+    return image, omitted
 
 
 def main():
@@ -122,12 +122,13 @@ def main():
         ('B   MMDetection + MMPose', prediction_box, prediction_points, PREDICTION),
     )):
         offset = index * (height + header + gap)
-        panel, outside = draw_panel(photo, source_size, bounds, landmarks, accent)
+        panel, omitted = draw_panel(photo, source_size, bounds, landmarks, accent)
         draw.rectangle((0, offset, width, offset + header), fill=DARK)
         draw.rectangle((27, offset + 27, 38, offset + 71), fill=accent)
         draw.text((57, offset + 49), title, fill='white', anchor='lm', font_size=51)
-        if outside:
-            draw.text((width - 28, offset + 49), f'Outside: {", ".join(outside)}',
+        if omitted:
+            label = 'Unlabeled' if index == 0 else 'Outside'
+            draw.text((width - 28, offset + 49), f'{label}: {", ".join(omitted)}',
                       fill=accent, anchor='rm', font_size=40)
         comparison.paste(panel, (0, offset + header))
 
