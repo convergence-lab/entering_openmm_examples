@@ -1,0 +1,114 @@
+{
+  "train_photos": [
+    "cat-walk.jpg",
+    "ear-training/oblique-table.jpg",
+    "ear-training/front-grass.jpg",
+    "ear-training/oblique-garden.jpg",
+    "ear-training/front-silver.jpg",
+    "ear-training/front-orange.jpg",
+    "coco-ears/train2017/000000346614.jpg",
+    "coco-ears/train2017/000000471064.jpg",
+    "coco-ears/train2017/000000103940.jpg",
+    "coco-ears/train2017/000000554958.jpg",
+    "coco-ears/train2017/000000119171.jpg",
+    "coco-ears/train2017/000000350854.jpg",
+    "coco-ears/train2017/000000040348.jpg",
+    "coco-ears/train2017/000000289523.jpg",
+    "coco-ears/train2017/000000388031.jpg",
+    "coco-ears/train2017/000000548141.jpg",
+    "coco-ears/train2017/000000320078.jpg",
+    "coco-ears/train2017/000000177492.jpg",
+    "coco-ears/train2017/000000377005.jpg",
+    "coco-ears/train2017/000000276507.jpg",
+    "coco-ears/train2017/000000467675.jpg",
+    "coco-ears/train2017/000000563403.jpg",
+    "coco-ears/train2017/000000579008.jpg",
+    "coco-ears/train2017/000000536711.jpg",
+    "coco-ears/train2017/000000077355.jpg",
+    "coco-ears/train2017/000000365353.jpg",
+    "coco-ears/train2017/000000452072.jpg",
+    "coco-ears/train2017/000000186484.jpg",
+    "coco-ears/train2017/000000092032.jpg",
+    "coco-ears/train2017/000000358976.jpg",
+    "coco-ears/train2017/000000457560.jpg",
+    "coco-ears/train2017/000000262727.jpg",
+    "coco-ears/train2017/000000541109.jpg",
+    "coco-ears/train2017/000000300170.jpg",
+    "coco-ears/train2017/000000304760.jpg",
+    "coco-ears/train2017/000000000599.jpg",
+    "coco-ears/train2017/000000084783.jpg",
+    "coco-ears/train2017/000000541950.jpg",
+    "coco-ears/train2017/000000346985.jpg",
+    "coco-ears/train2017/000000310058.jpg",
+    "coco-ears/train2017/000000557239.jpg",
+    "coco-ears/train2017/000000341270.jpg",
+    "coco-ears/train2017/000000026942.jpg",
+    "coco-ears/train2017/000000382441.jpg",
+    "coco-ears/train2017/000000467333.jpg",
+    "coco-ears/train2017/000000261225.jpg",
+    "coco-ears/train2017/000000138529.jpg",
+    "coco-ears/train2017/000000543034.jpg",
+    "coco-ears/train2017/000000169197.jpg",
+    "coco-ears/train2017/000000099314.jpg",
+    "coco-ears/train2017/000000460505.jpg",
+    "coco-ears/train2017/000000230548.jpg",
+    "coco-ears/train2017/000000378428.jpg",
+    "coco-ears/train2017/000000053457.jpg",
+    "coco-ears/train2017/000000243734.jpg",
+    "coco-ears/train2017/000000536067.jpg"
+  ],
+  "validation_photos": [
+    "cat-standing.jpg",
+    "ear-training/oblique-stone.jpg",
+    "ear-training/front-indoors.jpg",
+    "coco-ears/val2017/000000157807.jpg",
+    "coco-ears/val2017/000000153217.jpg",
+    "coco-ears/val2017/000000181859.jpg",
+    "coco-ears/val2017/000000119233.jpg",
+    "coco-ears/val2017/000000558073.jpg",
+    "coco-ears/val2017/000000290843.jpg",
+    "coco-ears/val2017/000000271728.jpg"
+  ],
+  "lr": 0.00015,
+  "baseline_mean_ear_error": 0.22454180814685878,
+  "selected_epoch": 20,
+  "selected_mean_ear_error": 0.10424093155951483,
+  "history": [
+    {
+      "epoch": 5,
+      "mean_ear_error": 0.12492775083162526
+    },
+    {
+      "epoch": 10,
+      "mean_ear_error": 0.12262320699035634
+    },
+    {
+      "epoch": 15,
+      "mean_ear_error": 0.12396289506929244
+    },
+    {
+      "epoch": 20,
+      "mean_ear_error": 0.10424093155951483
+    },
+    {
+      "epoch": 25,
+      "mean_ear_error": 0.10947035401676426
+    },
+    {
+      "epoch": 30,
+      "mean_ear_error": 0.11356245064232455
+    },
+    {
+      "epoch": 35,
+      "mean_ear_error": 0.11583897174558304
+    },
+    {
+      "epoch": 40,
+      "mean_ear_error": 0.12138295836622208
+    },
+    {
+      "epoch": 45,
+      "mean_ear_error": 0.1106577688589292
+    }
+  ]
+}

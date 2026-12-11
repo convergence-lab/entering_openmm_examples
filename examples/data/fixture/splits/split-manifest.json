@@ -1,0 +1,11 @@
+{
+  "seed": 21,
+  "groups": {
+    "session-00": "val",
+    "session-05": "test",
+    "session-02": "train",
+    "session-04": "train",
+    "session-03": "train",
+    "session-01": "train"
+  }
+}

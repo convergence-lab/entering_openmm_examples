@@ -1,0 +1,57 @@
+{
+  "train_photos": [
+    "cat-walk.jpg",
+    "ear-training/oblique-table.jpg",
+    "ear-training/front-grass.jpg",
+    "ear-training/oblique-garden.jpg",
+    "ear-training/front-silver.jpg",
+    "ear-training/front-orange.jpg"
+  ],
+  "validation_photos": [
+    "cat-standing.jpg",
+    "ear-training/oblique-stone.jpg",
+    "ear-training/front-indoors.jpg"
+  ],
+  "lr": 0.00015,
+  "baseline_mean_ear_error": 0.284279764555573,
+  "selected_epoch": 30,
+  "selected_mean_ear_error": 0.16822780852507746,
+  "history": [
+    {
+      "epoch": 5,
+      "mean_ear_error": 0.22524811913629392
+    },
+    {
+      "epoch": 10,
+      "mean_ear_error": 0.19994122930200306
+    },
+    {
+      "epoch": 15,
+      "mean_ear_error": 0.18261532729984817
+    },
+    {
+      "epoch": 20,
+      "mean_ear_error": 0.24158464895748302
+    },
+    {
+      "epoch": 25,
+      "mean_ear_error": 0.1687048812134909
+    },
+    {
+      "epoch": 30,
+      "mean_ear_error": 0.16822780852507746
+    },
+    {
+      "epoch": 35,
+      "mean_ear_error": 0.17064221214262684
+    },
+    {
+      "epoch": 40,
+      "mean_ear_error": 0.17179853560259228
+    },
+    {
+      "epoch": 45,
+      "mean_ear_error": 0.1699707136660363
+    }
+  ]
+}

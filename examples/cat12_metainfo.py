@@ -1,0 +1,36 @@
+"""第4章で付けたネコの12点と左右反転の定義。"""
+
+dataset_info = dict(
+    dataset_name='cat12',
+    keypoint_info={
+        0: dict(id=0, name='nose', swap=''),
+        1: dict(id=1, name='left_ear_tip', swap='right_ear_tip'),
+        2: dict(id=2, name='right_ear_tip', swap='left_ear_tip'),
+        3: dict(id=3, name='left_front_paw', swap='right_front_paw'),
+        4: dict(id=4, name='right_front_paw', swap='left_front_paw'),
+        5: dict(id=5, name='left_hind_paw', swap='right_hind_paw'),
+        6: dict(id=6, name='right_hind_paw', swap='left_hind_paw'),
+        7: dict(id=7, name='tail_tip', swap=''),
+        8: dict(id=8, name='left_shoulder', swap='right_shoulder'),
+        9: dict(id=9, name='right_shoulder', swap='left_shoulder'),
+        10: dict(id=10, name='left_hip', swap='right_hip'),
+        11: dict(id=11, name='right_hip', swap='left_hip'),
+    },
+    skeleton_info={
+        0: dict(id=0, link=('nose', 'left_ear_tip')),
+        1: dict(id=1, link=('nose', 'right_ear_tip')),
+        2: dict(id=2, link=('nose', 'left_shoulder')),
+        3: dict(id=3, link=('nose', 'right_shoulder')),
+        4: dict(id=4, link=('left_shoulder', 'right_shoulder')),
+        5: dict(id=5, link=('left_shoulder', 'left_front_paw')),
+        6: dict(id=6, link=('right_shoulder', 'right_front_paw')),
+        7: dict(id=7, link=('left_shoulder', 'left_hip')),
+        8: dict(id=8, link=('right_shoulder', 'right_hip')),
+        9: dict(id=9, link=('left_hip', 'right_hip')),
+        10: dict(id=10, link=('left_hip', 'left_hind_paw')),
+        11: dict(id=11, link=('right_hip', 'right_hind_paw')),
+        12: dict(id=12, link=('left_hip', 'tail_tip')),
+    },
+    joint_weights=[1.0] * 12,
+    sigmas=[],
+)
