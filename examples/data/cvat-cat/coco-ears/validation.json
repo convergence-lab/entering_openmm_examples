@@ -1,6 +1,6 @@
 {
   "train_photos": [
-    "cat-walk.jpg",
+    "cat-stone-wall.jpg",
     "ear-training/oblique-table.jpg",
     "ear-training/front-grass.jpg",
     "ear-training/oblique-garden.jpg",
@@ -58,7 +58,7 @@
     "coco-ears/train2017/000000536067.jpg"
   ],
   "validation_photos": [
-    "cat-standing.jpg",
+    "cat-orange-pavement.jpg",
     "ear-training/oblique-stone.jpg",
     "ear-training/front-indoors.jpg",
     "coco-ears/val2017/000000157807.jpg",
@@ -70,45 +70,45 @@
     "coco-ears/val2017/000000271728.jpg"
   ],
   "lr": 0.00015,
-  "baseline_mean_ear_error": 0.22454180814685878,
-  "selected_epoch": 20,
-  "selected_mean_ear_error": 0.10424093155951483,
+  "baseline_mean_ear_error": 0.2272833621770515,
+  "selected_epoch": 35,
+  "selected_mean_ear_error": 0.09702934101784086,
   "history": [
     {
       "epoch": 5,
-      "mean_ear_error": 0.12492775083162526
+      "mean_ear_error": 0.1224376644126735
     },
     {
       "epoch": 10,
-      "mean_ear_error": 0.12262320699035634
+      "mean_ear_error": 0.11847048931287796
     },
     {
       "epoch": 15,
-      "mean_ear_error": 0.12396289506929244
+      "mean_ear_error": 0.133885629784817
     },
     {
       "epoch": 20,
-      "mean_ear_error": 0.10424093155951483
+      "mean_ear_error": 0.1150112344586092
     },
     {
       "epoch": 25,
-      "mean_ear_error": 0.10947035401676426
+      "mean_ear_error": 0.11200672329664611
     },
     {
       "epoch": 30,
-      "mean_ear_error": 0.11356245064232455
+      "mean_ear_error": 0.0992151341954037
     },
     {
       "epoch": 35,
-      "mean_ear_error": 0.11583897174558304
+      "mean_ear_error": 0.09702934101784086
     },
     {
       "epoch": 40,
-      "mean_ear_error": 0.12138295836622208
+      "mean_ear_error": 0.09714866187951886
     },
     {
       "epoch": 45,
-      "mean_ear_error": 0.1106577688589292
+      "mean_ear_error": 0.09782117415723181
     }
   ]
 }

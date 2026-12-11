@@ -1,6 +1,6 @@
 {
   "train_photos": [
-    "cat-walk.jpg",
+    "cat-stone-wall.jpg",
     "ear-training/oblique-table.jpg",
     "ear-training/front-grass.jpg",
     "ear-training/oblique-garden.jpg",
@@ -8,50 +8,50 @@
     "ear-training/front-orange.jpg"
   ],
   "validation_photos": [
-    "cat-standing.jpg",
+    "cat-orange-pavement.jpg",
     "ear-training/oblique-stone.jpg",
     "ear-training/front-indoors.jpg"
   ],
   "lr": 0.00015,
-  "baseline_mean_ear_error": 0.284279764555573,
+  "baseline_mean_ear_error": 0.2939099620167356,
   "selected_epoch": 30,
-  "selected_mean_ear_error": 0.16822780852507746,
+  "selected_mean_ear_error": 0.19454424985745675,
   "history": [
     {
       "epoch": 5,
-      "mean_ear_error": 0.22524811913629392
+      "mean_ear_error": 0.22014476179438905
     },
     {
       "epoch": 10,
-      "mean_ear_error": 0.19994122930200306
+      "mean_ear_error": 0.21849468858870527
     },
     {
       "epoch": 15,
-      "mean_ear_error": 0.18261532729984817
+      "mean_ear_error": 0.2108425784144908
     },
     {
       "epoch": 20,
-      "mean_ear_error": 0.24158464895748302
+      "mean_ear_error": 0.20884765391360102
     },
     {
       "epoch": 25,
-      "mean_ear_error": 0.1687048812134909
+      "mean_ear_error": 0.20742842342833787
     },
     {
       "epoch": 30,
-      "mean_ear_error": 0.16822780852507746
+      "mean_ear_error": 0.19454424985745675
     },
     {
       "epoch": 35,
-      "mean_ear_error": 0.17064221214262684
+      "mean_ear_error": 0.1960487422705631
     },
     {
       "epoch": 40,
-      "mean_ear_error": 0.17179853560259228
+      "mean_ear_error": 0.19496379921961507
     },
     {
       "epoch": 45,
-      "mean_ear_error": 0.1699707136660363
+      "mean_ear_error": 0.19563973863864267
     }
   ]
 }

@@ -3,217 +3,23 @@
   <version>1.1</version>
   <meta>
     <task>
-      <id>5</id>
-      <name>cat-landmarks-12</name>
+      <id>6</id>
+      <name>cat-skeleton-full-body</name>
       <size>3</size>
       <mode>annotation</mode>
       <overlap>0</overlap>
       <bugtracker></bugtracker>
-      <created>2026-12-04 04:52:47.767671+00:00</created>
-      <updated>2026-12-04 04:52:49.554348+00:00</updated>
+      <created>2026-12-11 08:56:55.639895+00:00</created>
+      <updated>2026-12-11 08:56:58.208682+00:00</updated>
       <subset>default</subset>
       <start_frame>0</start_frame>
       <stop_frame>2</stop_frame>
       <frame_filter></frame_filter>
       <segments>
         <segment>
-          <id>5</id>
+          <id>6</id>
           <start>0</start>
           <stop>2</stop>
+          <url>http://127.0.0.1:18078/api/tasks/6/dataset/export/api/jobs/6</url>
         </segment>
       </segments>
-      <assignee></assignee>
-      <labels>
-        <label>
-          <name>cat</name>
-          <color>#19e6b1</color>
-          <type>skeleton</type>
-          <attributes>
-          </attributes>
-          <svg>&lt;line data-type="edge" data-node-from="1" data-node-to="2"&gt;&lt;/line&gt;&lt;line data-type="edge" data-node-from="1" data-node-to="3"&gt;&lt;/line&gt;&lt;line data-type="edge" data-node-from="1" data-node-to="9"&gt;&lt;/line&gt;&lt;line data-type="edge" data-node-from="1" data-node-to="10"&gt;&lt;/line&gt;&lt;line data-type="edge" data-node-from="9" data-node-to="10"&gt;&lt;/line&gt;&lt;line data-type="edge" data-node-from="9" data-node-to="4"&gt;&lt;/line&gt;&lt;line data-type="edge" data-node-from="10" data-node-to="5"&gt;&lt;/line&gt;&lt;line data-type="edge" data-node-from="9" data-node-to="11"&gt;&lt;/line&gt;&lt;line data-type="edge" data-node-from="10" data-node-to="12"&gt;&lt;/line&gt;&lt;line data-type="edge" data-node-from="11" data-node-to="12"&gt;&lt;/line&gt;&lt;line data-type="edge" data-node-from="11" data-node-to="6"&gt;&lt;/line&gt;&lt;line data-type="edge" data-node-from="12" data-node-to="7"&gt;&lt;/line&gt;&lt;line data-type="edge" data-node-from="11" data-node-to="8"&gt;&lt;/line&gt;&lt;circle r="1.5" cx="94.67" cy="33.70" data-type="element node" data-element-id="1" data-node-id="1" data-label-name="nose"&gt;&lt;/circle&gt;&lt;circle r="1.5" cx="96.06" cy="9.40" data-type="element node" data-element-id="2" data-node-id="2" data-label-name="left_ear_tip"&gt;&lt;/circle&gt;&lt;circle r="1.5" cx="83.94" cy="10.60" data-type="element node" data-element-id="3" data-node-id="3" data-label-name="right_ear_tip"&gt;&lt;/circle&gt;&lt;circle r="1.5" cx="83.11" cy="79.70" data-type="element node" data-element-id="4" data-node-id="4" data-label-name="left_front_paw"&gt;&lt;/circle&gt;&lt;circle r="1.5" cx="65.22" cy="78.90" data-type="element node" data-element-id="5" data-node-id="5" data-label-name="right_front_paw"&gt;&lt;/circle&gt;&lt;circle r="1.5" cx="26.00" cy="80.90" data-type="element node" data-element-id="6" data-node-id="6" data-label-name="left_hind_paw"&gt;&lt;/circle&gt;&lt;circle r="1.5" cx="52.22" cy="80.10" data-type="element node" data-element-id="7" data-node-id="7" data-label-name="right_hind_paw"&gt;&lt;/circle&gt;&lt;circle r="1.5" cx="3.83" cy="43.20" data-type="element node" data-element-id="8" data-node-id="8" data-label-name="tail_tip"&gt;&lt;/circle&gt;&lt;circle r="1.5" cx="77.78" cy="41.00" data-type="element node" data-element-id="9" data-node-id="9" data-label-name="left_shoulder"&gt;&lt;/circle&gt;&lt;circle r="1.5" cx="71.50" cy="41.10" data-type="element node" data-element-id="10" data-node-id="10" data-label-name="right_shoulder"&gt;&lt;/circle&gt;&lt;circle r="1.5" cx="35.89" cy="38.90" data-type="element node" data-element-id="11" data-node-id="11" data-label-name="left_hip"&gt;&lt;/circle&gt;&lt;circle r="1.5" cx="42.22" cy="38.30" data-type="element node" data-element-id="12" data-node-id="12" data-label-name="right_hip"&gt;&lt;/circle&gt;</svg>
-        </label>
-        <label>
-          <name>nose</name>
-          <color>#19e6b1</color>
-          <type>points</type>
-          <attributes>
-          </attributes>
-          <parent>cat</parent>
-        </label>
-        <label>
-          <name>left_ear_tip</name>
-          <color>#19e6b1</color>
-          <type>points</type>
-          <attributes>
-          </attributes>
-          <parent>cat</parent>
-        </label>
-        <label>
-          <name>right_ear_tip</name>
-          <color>#19e6b1</color>
-          <type>points</type>
-          <attributes>
-          </attributes>
-          <parent>cat</parent>
-        </label>
-        <label>
-          <name>left_front_paw</name>
-          <color>#19e6b1</color>
-          <type>points</type>
-          <attributes>
-          </attributes>
-          <parent>cat</parent>
-        </label>
-        <label>
-          <name>right_front_paw</name>
-          <color>#19e6b1</color>
-          <type>points</type>
-          <attributes>
-          </attributes>
-          <parent>cat</parent>
-        </label>
-        <label>
-          <name>left_hind_paw</name>
-          <color>#19e6b1</color>
-          <type>points</type>
-          <attributes>
-          </attributes>
-          <parent>cat</parent>
-        </label>
-        <label>
-          <name>right_hind_paw</name>
-          <color>#19e6b1</color>
-          <type>points</type>
-          <attributes>
-          </attributes>
-          <parent>cat</parent>
-        </label>
-        <label>
-          <name>tail_tip</name>
-          <color>#19e6b1</color>
-          <type>points</type>
-          <attributes>
-          </attributes>
-          <parent>cat</parent>
-        </label>
-        <label>
-          <name>left_shoulder</name>
-          <color>#19e6b1</color>
-          <type>points</type>
-          <attributes>
-          </attributes>
-          <parent>cat</parent>
-        </label>
-        <label>
-          <name>right_shoulder</name>
-          <color>#19e6b1</color>
-          <type>points</type>
-          <attributes>
-          </attributes>
-          <parent>cat</parent>
-        </label>
-        <label>
-          <name>left_hip</name>
-          <color>#19e6b1</color>
-          <type>points</type>
-          <attributes>
-          </attributes>
-          <parent>cat</parent>
-        </label>
-        <label>
-          <name>right_hip</name>
-          <color>#19e6b1</color>
-          <type>points</type>
-          <attributes>
-          </attributes>
-          <parent>cat</parent>
-        </label>
-      </labels>
-    </task>
-    <dumped>2026-12-04 04:52:51.208856+00:00</dumped>
-  </meta>
-  <image id="0" name="cat-walk.jpg" width="1797" height="963">
-    <skeleton label="cat" source="manual" z_order="0">
-      <points label="left_hip" source="manual" outside="0" occluded="1" points="646.00,389.00">
-      </points>
-      <points label="right_hip" source="manual" outside="0" occluded="0" points="760.00,383.00">
-      </points>
-      <points label="nose" source="manual" outside="0" occluded="0" points="1704.00,337.00">
-      </points>
-      <points label="left_ear_tip" source="manual" outside="0" occluded="0" points="1729.00,94.00">
-      </points>
-      <points label="right_ear_tip" source="manual" outside="0" occluded="0" points="1511.00,106.00">
-      </points>
-      <points label="left_front_paw" source="manual" outside="0" occluded="0" points="1496.00,797.00">
-      </points>
-      <points label="right_front_paw" source="manual" outside="0" occluded="0" points="1174.00,789.00">
-      </points>
-      <points label="left_hind_paw" source="manual" outside="0" occluded="0" points="468.00,809.00">
-      </points>
-      <points label="right_hind_paw" source="manual" outside="0" occluded="0" points="940.00,801.00">
-      </points>
-      <points label="tail_tip" source="manual" outside="0" occluded="0" points="69.00,432.00">
-      </points>
-      <points label="left_shoulder" source="manual" outside="0" occluded="1" points="1400.00,410.00">
-      </points>
-      <points label="right_shoulder" source="manual" outside="0" occluded="0" points="1287.00,411.00">
-      </points>
-    </skeleton>
-  </image>
-  <image id="1" name="cat-snow.jpg" width="6016" height="4000">
-    <skeleton label="cat" source="manual" z_order="0">
-      <points label="right_front_paw" source="manual" outside="1" occluded="0" points="0.00,0.00">
-      </points>
-      <points label="nose" source="manual" outside="0" occluded="0" points="3325.00,1445.00">
-      </points>
-      <points label="left_ear_tip" source="manual" outside="0" occluded="0" points="3980.00,120.00">
-      </points>
-      <points label="right_ear_tip" source="manual" outside="0" occluded="0" points="2660.00,155.00">
-      </points>
-      <points label="left_front_paw" source="manual" outside="1" occluded="0" points="0.00,0.00">
-      </points>
-      <points label="left_hind_paw" source="manual" outside="1" occluded="0" points="0.00,0.00">
-      </points>
-      <points label="right_hind_paw" source="manual" outside="1" occluded="0" points="0.00,0.00">
-      </points>
-      <points label="tail_tip" source="manual" outside="1" occluded="0" points="0.00,0.00">
-      </points>
-      <points label="left_shoulder" source="manual" outside="0" occluded="1" points="4235.00,2557.00">
-      </points>
-      <points label="right_shoulder" source="manual" outside="0" occluded="1" points="3068.00,2418.00">
-      </points>
-      <points label="left_hip" source="manual" outside="1" occluded="0" points="0.00,0.00">
-      </points>
-      <points label="right_hip" source="manual" outside="1" occluded="0" points="0.00,0.00">
-      </points>
-    </skeleton>
-  </image>
-  <image id="2" name="cat-standing.jpg" width="2128" height="2128">
-    <skeleton label="cat" source="manual" z_order="0">
-      <points label="right_hip" source="manual" outside="0" occluded="0" points="983.00,1138.00">
-      </points>
-      <points label="nose" source="manual" outside="0" occluded="1" points="1384.00,730.00">
-      </points>
-      <points label="left_ear_tip" source="manual" outside="0" occluded="0" points="1248.00,581.00">
-      </points>
-      <points label="right_ear_tip" source="manual" outside="0" occluded="0" points="1371.00,639.00">
-      </points>
-      <points label="left_front_paw" source="manual" outside="0" occluded="0" points="1133.00,1209.00">
-      </points>
-      <points label="right_front_paw" source="manual" outside="0" occluded="0" points="1243.00,1249.00">
-      </points>
-      <points label="left_hind_paw" source="manual" outside="0" occluded="1" points="920.00,1297.00">
-      </points>
-      <points label="right_hind_paw" source="manual" outside="0" occluded="0" points="1019.00,1407.00">
-      </points>
-      <points label="tail_tip" source="manual" outside="0" occluded="0" points="635.00,1372.00">
-      </points>
-      <points label="left_shoulder" source="manual" outside="0" occluded="1" points="1117.00,915.00">
-      </points>
-      <points label="right_shoulder" source="manual" outside="0" occluded="0" points="1196.00,898.00">
-      </points>
-      <points label="left_hip" source="manual" outside="0" occluded="1" points="860.00,1126.00">
-      </points>
-    </skeleton>
-  </image>
-</annotations>
